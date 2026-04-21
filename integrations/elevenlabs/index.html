@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Steve Glaude Clone — ElevenLabs Conversational AI</title>
+    <meta
+      name="description"
+      content="Talk to the Steve Glaude Clone, an ElevenLabs Conversational AI agent deployed from The Agency."
+    />
+    <style>
+      :root {
+        --fg: #0f172a;
+        --muted: #475569;
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --border: #e2e8f0;
+        --accent: #6366f1;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+          Ubuntu, Cantarell, sans-serif;
+        color: var(--fg);
+        background: var(--bg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem 1rem;
+      }
+
+      main {
+        width: 100%;
+        max-width: 640px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 2.5rem 2rem;
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      }
+
+      h1 {
+        margin: 0 0 0.5rem;
+        font-size: 1.75rem;
+        line-height: 1.25;
+      }
+
+      .subtitle {
+        margin: 0 0 1.75rem;
+        color: var(--muted);
+        font-size: 1rem;
+      }
+
+      ol {
+        color: var(--muted);
+        line-height: 1.6;
+        padding-left: 1.25rem;
+        margin: 0 0 1.75rem;
+      }
+
+      ol li {
+        margin-bottom: 0.25rem;
+      }
+
+      .meta {
+        display: grid;
+        gap: 0.5rem;
+        padding: 1rem 1.25rem;
+        background: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        font-size: 0.875rem;
+        color: var(--muted);
+      }
+
+      .meta code {
+        background: #e2e8f0;
+        padding: 0.1rem 0.4rem;
+        border-radius: 4px;
+        font-size: 0.8125rem;
+        color: var(--fg);
+      }
+
+      footer {
+        margin-top: 2rem;
+        font-size: 0.8125rem;
+        color: var(--muted);
+      }
+
+      footer a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      footer a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Steve Glaude Clone</h1>
+      <p class="subtitle">
+        An ElevenLabs Conversational AI agent — click the widget in the corner
+        to start talking.
+      </p>
+
+      <ol>
+        <li>Tap the floating widget that appears on this page.</li>
+        <li>Grant microphone permission when your browser asks.</li>
+        <li>Speak naturally — the agent will respond with voice.</li>
+      </ol>
+
+      <div class="meta">
+        <div><strong>Agent</strong>: Steve Glaude Clone</div>
+        <div>
+          <strong>Agent ID</strong>:
+          <code>agent_2501kbxt34q3fbztwsa7qg704nh8</code>
+        </div>
+      </div>
+
+      <footer>
+        Powered by
+        <a href="https://elevenlabs.io/docs/eleven-agents" target="_blank" rel="noopener">
+          ElevenLabs Conversational AI</a>
+        · Part of
+        <a href="../../README.md">The Agency</a>
+      </footer>
+    </main>
+
+    <elevenlabs-convai agent-id="agent_2501kbxt34q3fbztwsa7qg704nh8"></elevenlabs-convai>
+    <script src="https://elevenlabs.io/convai-widget/index.js" async></script>
+  </body>
+</html>

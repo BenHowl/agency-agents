@@ -13,6 +13,11 @@ compatible with popular agentic coding tools.
 - **[Aider](#aider)** — `CONVENTIONS.md` in `aider/`
 - **[Windsurf](#windsurf)** — `.windsurfrules` in `windsurf/`
 
+## Voice Deployments
+
+- **[ElevenLabs Conversational AI](#elevenlabs)** — static HTML widget for the
+  Steve Glaude Clone voice agent in `elevenlabs/`
+
 ## Quick Install
 
 ```bash
@@ -115,3 +120,22 @@ cd /your/project && /path/to/agency-agents/scripts/install.sh --tool windsurf
 ```
 
 See [windsurf/README.md](windsurf/README.md) for details.
+
+---
+
+## ElevenLabs
+
+A standalone deployment of the **Steve Glaude Clone** ElevenLabs
+Conversational AI agent (`agent_2501kbxt34q3fbztwsa7qg704nh8`). Ships as a
+single static HTML page using the official `<elevenlabs-convai>` widget — no
+build step, no dependencies.
+
+```bash
+cd integrations/elevenlabs
+python3 -m http.server 8000
+# open http://localhost:8000 and click the floating widget
+```
+
+See [elevenlabs/README.md](elevenlabs/README.md) for embed snippets, hosting
+options, and alternate SDK paths (React, React Native, Python, WebSocket,
+WebRTC).
